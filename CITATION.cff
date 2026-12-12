@@ -1,0 +1,35 @@
+# TODO: replace the placeholder authors below with the real author list
+#       (one entry per person, in citation order). Add `orcid:` for each
+#       author as https://orcid.org/XXXX-XXXX-XXXX-XXXX once known.
+# TODO: replace the placeholder Zenodo DOI (zenodo.XXXXXXX) with the real
+#       one once the deposit is published; it also appears in README.md.
+# TODO: add `repository-code:` (URL of the public repository) and
+#       `date-released:` (YYYY-MM-DD) when the release is cut.
+# TODO: once the CORAL paper is published, add a `preferred-citation:`
+#       block pointing to it.
+cff-version: 1.2.0
+message: "If you use CORAL, please cite it using the metadata below."
+type: software
+title: "CORAL: Cell Line Outlier Reporting and Analysis"
+version: 2.0.0
+license: MIT
+doi: 10.5281/zenodo.XXXXXXX
+authors:
+  - family-names: "Lastname1"
+    given-names: "Firstname1"
+    affiliation: "Ellison Medical Institute"
+  - family-names: "Lastname2"
+    given-names: "Firstname2"
+    affiliation: "Ellison Medical Institute"
+abstract: >-
+  CORAL is an R Shiny dashboard for quality control of plate-based cell line
+  assay data. It computes CV, Z-prime and SSMD, fits 4-parameter logistic
+  dose-response curves, and diagnoses changes over time with statistical
+  process control. It also includes a simulator that generates synthetic
+  CTG-like longitudinal screening datasets.
+keywords:
+  - quality control
+  - dose-response
+  - cell-based assays
+  - statistical process control
+  - R Shiny

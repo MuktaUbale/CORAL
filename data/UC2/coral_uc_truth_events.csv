@@ -1,0 +1,4 @@
+event_id,type,shape,severity,start_experiment,end_experiment,start_date,end_date,start_passage,end_passage,selectors_json,parameters_json,metadata_json,evaluation_json
+manual-dispensing-drift,dispensing_problem,ramp,1,8,14,NA,NA,NA,NA,"{""cell_line"":""PC3"",""control_class"":""treatment""}","{""extra_noise_cv"":0.25,""delivered_conc_cv"":0.5}",[],[]
+dispensing-recovery,dispensing_problem,recovery,1,15,18,NA,NA,NA,NA,"{""cell_line"":""PC3"",""control_class"":""treatment""}","{""extra_noise_cv"":0.25,""delivered_conc_cv"":0.5}",[],[]
+automation-sop-v2,metadata_transition,step,1,15,NA,NA,NA,NA,NA,"{""cell_line"":""PC3""}",[],"{""sop"":""Synthetic Drug Discovery SOP v2 (automated dispensing)"",""liquid_handler"":""Tecan""}",[]

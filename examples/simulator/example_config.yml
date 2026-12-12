@@ -1,0 +1,11 @@
+preset: invisible-gradual-drift
+simulation:
+  seed: 123
+  experiments_per_cell_line: 4
+  plates_per_experiment: 1
+  cell_lines:
+    - PC3
+layout:
+  randomize: false
+output:
+  prefix: example_synthetic_coral

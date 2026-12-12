@@ -1,0 +1,4 @@
+cell_line,compound_id,qualitative_response,rel50_log10_mean,rel50_log10_sd,hill_mean,min_mean,max_mean,modality,compound_name,hill_sd,min_sd,max_sd,concentration_units,exposure_hours,evidence_level,provenance_url,caveats
+PC3,staurosporine,sensitive,0.3,0.1,1.2,3,100,ctg_viability,staurosporine,0.2,4,4,uM,72,assumed; replace with LIMS medians,NA,Synthetic; calibrated to internal reference fits.
+PC3,paclitaxel,partial,-0.6,0.12,1,25,100,ctg_viability,paclitaxel,0.2,4,4,uM,72,assumed; replace with LIMS medians,NA,Synthetic; calibrated to internal reference fits.
+PC3,enzalutamide,weak,1.5,0.2,1,88,100,ctg_viability,enzalutamide,0.2,4,4,uM,72,assumed; replace with LIMS medians,NA,Synthetic; calibrated to internal reference fits.

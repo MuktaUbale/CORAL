@@ -1,0 +1,25 @@
+experiment_id,experiment_index,plate_id,plate_index,culture_name,culture_passage,start_date,instrument,sop,z_prime,ssmd,n_vehicle_controls,n_kill_controls,control_window_degenerate,avg_cv,avg_cv_flag,zprime_flag,ssmd_flag,plate_flag
+900000,1,1000,1,PC3,10,2025-07-01,Synthetic Reader A,Synthetic Drug Discovery SOP,0.9052391195565008,-41.525890933294896,12,12,FALSE,3.108623310125407,Green,Green,Green,Green
+900001,2,1001,1,PC3,11,2025-07-15,Synthetic Reader A,Synthetic Drug Discovery SOP,0.8565211435211859,-24.88709211791382,12,12,FALSE,3.0391370479224693,Green,Green,Green,Green
+900002,3,1002,1,PC3,12,2025-07-19,Synthetic Reader A,Synthetic Drug Discovery SOP,0.8857960286192228,-30.938940750461057,12,12,FALSE,2.8380837709076387,Green,Green,Green,Green
+900003,4,1003,1,PC3,13,2025-07-23,Synthetic Reader A,Synthetic Drug Discovery SOP,0.8602384330180374,-24.089610262124545,12,12,FALSE,2.905157895407308,Green,Green,Green,Green
+900004,5,1004,1,PC3,14,2025-08-06,Synthetic Reader A,Synthetic Drug Discovery SOP,0.8773661113537945,-29.897985643126557,12,12,FALSE,2.875752560304354,Green,Green,Green,Green
+900005,6,1005,1,PC3,15,2025-08-20,Synthetic Reader A,Synthetic Drug Discovery SOP,0.8829923745511564,-32.43380846963892,12,12,FALSE,2.9146946198652306,Green,Green,Green,Green
+900006,7,1006,1,PC3,16,2025-08-30,Synthetic Reader A,Synthetic Drug Discovery SOP,0.8814349988412123,-31.520851694093437,12,12,FALSE,2.508540879096815,Green,Green,Green,Green
+900007,8,1007,1,PC3,17,2025-09-03,Synthetic Reader A,Synthetic Drug Discovery SOP,0.880747486116892,-30.107733916433293,12,12,FALSE,2.5883301607315183,Green,Green,Green,Green
+900008,9,1008,1,PC3,18,2025-09-07,Synthetic Reader A,Synthetic Drug Discovery SOP,0.8937765135355731,-35.88837510246762,12,12,FALSE,5.590002746685246,Green,Green,Green,Green
+900009,10,1009,1,PC3,19,2025-09-21,Synthetic Reader A,Synthetic Drug Discovery SOP,0.8920859878737948,-34.65735467625825,12,12,FALSE,8.409149243129336,Green,Green,Green,Green
+900010,11,1010,1,PC3,20,2025-09-28,Synthetic Reader A,Synthetic Drug Discovery SOP,0.8717253203821738,-29.00482301362297,12,12,FALSE,11.330640485812042,Beige,Green,Green,Beige
+900011,12,1011,1,PC3,21,2025-10-05,Synthetic Reader A,Synthetic Drug Discovery SOP,0.835580543033658,-22.22516709359045,12,12,FALSE,17.422909843534683,Red,Green,Green,Red
+900012,13,1012,1,PC3,22,2025-10-09,Synthetic Reader A,Synthetic Drug Discovery SOP,0.9190970068705504,-51.309083311874524,12,12,FALSE,22.317004461677637,Red,Green,Green,Red
+900013,14,1013,1,PC3,23,2025-10-13,Synthetic Reader A,Synthetic Drug Discovery SOP,0.8920159272966135,-34.72935233197686,12,12,FALSE,20.229730511208427,Red,Green,Green,Red
+900014,15,1014,1,PC3,24,2025-11-03,Synthetic Reader A,Synthetic Drug Discovery SOP v2 (automated dispensing),0.8865422895646506,-33.708643274792884,12,12,FALSE,20.787288001021693,Red,Green,Green,Red
+900015,16,1015,1,PC3,25,2025-11-07,Synthetic Reader A,Synthetic Drug Discovery SOP v2 (automated dispensing),0.8644816277022038,-27.312435845430578,12,12,FALSE,14.827144307387046,Beige,Green,Green,Beige
+900016,17,1016,1,PC3,26,2025-11-28,Synthetic Reader A,Synthetic Drug Discovery SOP v2 (automated dispensing),0.9254726458453738,-52.48936399174862,12,12,FALSE,7.818055968996278,Green,Green,Green,Green
+900017,18,1017,1,PC3,27,2025-12-08,Synthetic Reader A,Synthetic Drug Discovery SOP v2 (automated dispensing),0.8955038644194039,-33.77841967807228,12,12,FALSE,2.650582986022434,Green,Green,Green,Green
+900018,19,1018,1,PC3,28,2025-12-18,Synthetic Reader A,Synthetic Drug Discovery SOP v2 (automated dispensing),0.9066718910941646,-38.49107185077795,12,12,FALSE,2.870228029542512,Green,Green,Green,Green
+900019,20,1019,1,PC3,29,2025-12-28,Synthetic Reader A,Synthetic Drug Discovery SOP v2 (automated dispensing),0.8875257334211334,-31.611221427116806,12,12,FALSE,2.713952748699312,Green,Green,Green,Green
+900020,21,1020,1,PC3,30,2026-01-01,Synthetic Reader A,Synthetic Drug Discovery SOP v2 (automated dispensing),0.8756363001541293,-30.72924616563186,12,12,FALSE,2.9098803120060537,Green,Green,Green,Green
+900021,22,1021,1,PC3,31,2026-01-05,Synthetic Reader A,Synthetic Drug Discovery SOP v2 (automated dispensing),0.8792875850156789,-31.083737476026712,12,12,FALSE,2.882141620163247,Green,Green,Green,Green
+900022,23,1022,1,PC3,32,2026-01-26,Synthetic Reader A,Synthetic Drug Discovery SOP v2 (automated dispensing),0.8337999639658488,-20.312217526982845,12,12,FALSE,3.4220495892421288,Green,Green,Green,Green
+900023,24,1023,1,PC3,33,2026-02-09,Synthetic Reader A,Synthetic Drug Discovery SOP v2 (automated dispensing),0.8718373170201836,-27.009333297886826,12,12,FALSE,2.4537253417161056,Green,Green,Green,Green

@@ -1,0 +1,2 @@
+event_id,type,shape,severity,start_experiment,end_experiment,start_date,end_date,start_passage,end_passage,selectors_json,parameters_json,metadata_json,evaluation_json
+lncap-passage-driven-viability-decline,culture_viability_loss,ramp,1,1,16,NA,NA,14,29,"{""cell_line"":""LNCaP"",""control_class"":[""vehicle"",""treatment""]}","{""viable_fraction_loss"":0.45,""seeding_cv_extra"":0.25}",[],[]

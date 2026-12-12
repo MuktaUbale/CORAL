@@ -1,0 +1,41 @@
+Type: project
+Title: Cell Line Outlier Reporting and Analysis
+Version: 2.0.0
+License: MIT
+Description: R Shiny dashboard for quality control of plate-based cell line
+    assay data (CV, Z-prime, SSMD, 4-parameter logistic dose-response fits,
+    statistical process control series diagnosis), plus a synthetic data
+    simulator that produces CTG-like longitudinal screening datasets. This
+    file declares CORAL's direct dependencies; renv.lock pins the full
+    resolved environment.
+Imports:
+    changepoint,
+    dplyr,
+    drc,
+    DT,
+    fs,
+    ggplot2,
+    jsonlite,
+    plotly,
+    purrr,
+    qcc,
+    R6,
+    RColorBrewer,
+    readr,
+    readxl,
+    rlang,
+    shiny,
+    shinyFiles,
+    shinyWidgets,
+    stringr,
+    tibble,
+    tidyr,
+    tidyverse,
+    yaml,
+    zoo
+Suggests:
+    DBI,
+    ROracle,
+    testthat,
+    withr
+Encoding: UTF-8

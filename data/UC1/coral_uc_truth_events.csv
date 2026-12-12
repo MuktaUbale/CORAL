@@ -1,0 +1,3 @@
+event_id,type,shape,severity,start_experiment,end_experiment,start_date,end_date,start_passage,end_passage,selectors_json,parameters_json,metadata_json,evaluation_json
+benign-reader-swap,reader_degradation,step,1,13,NA,NA,NA,NA,NA,"{""cell_line"":[""PC3"",""LNCaP""]}","{""gain_shift"":0.15}","{""instrument"":""Synthetic Reader B""}",[]
+single-plate-failure,singular_plate_failure,transient,1,19,19,NA,NA,NA,NA,"{""cell_line"":""PC3"",""plate_index"":2}","{""signal_scale"":0.6,""extra_noise_sd"":50000}","{""operator"":""operator-d""}",[]

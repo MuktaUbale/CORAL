@@ -1,0 +1,74 @@
+study_name: Synthetic CORAL Drift
+simulation:
+  modality: ctg_viability
+  cell_lines: PC3
+  experiments_per_cell_line: 6.0
+  plates_per_experiment: 1.0
+  months: 4.0
+  start_date: '2026-01-01'
+  starting_passage: 8.0
+  passage_increment: 1.0
+  thaw_every_experiments: .na
+  seed: 101.0
+layout:
+  rows: 8.0
+  cols: 12.0
+  vehicle_controls: 12.0
+  kill_controls: 12.0
+  technical_replicates: 3.0
+  concentrations:
+  - 0.003
+  - 0.01
+  - 0.03
+  - 0.1
+  - 0.3
+  - 1.0
+  - 3.0
+  - 10.0
+  randomize: no
+  fill_unused_with_ignore: yes
+measurement:
+  background: 5000.0
+  live_signal: 320000.0
+  kill_signal: 14000.0
+  additive_noise_sd: 2500.0
+  experiment_gain_cv: 0.03
+  plate_gain_cv: 0.04
+  seeding_cv: 0.06
+  delivered_conc_cv: 0.04
+output:
+  formats:
+  - csv
+  - rds
+  include_lowercase_adapter: yes
+  prefix: synthetic_coral
+events:
+- event_id: dispensing-ramp
+  type: dispensing_problem
+  shape: ramp
+  severity: 0.8
+  start_experiment: 2.0
+  end_experiment: 5.0
+  selectors:
+    cell_line: PC3
+  parameters:
+    extra_noise_cv: 0.22
+    delivered_conc_cv: 0.18
+  metadata:
+    liquid_handler: LH-A
+  evaluation:
+    target: avg_cv
+    alert_window_experiments: 1.0
+- event_id: dispensing-recovery
+  type: dispensing_problem
+  shape: recovery
+  severity: 0.8
+  start_experiment: 5.0
+  end_experiment: 6.0
+  selectors:
+    cell_line: PC3
+  parameters:
+    extra_noise_cv: 0.22
+    delivered_conc_cv: 0.18
+  metadata:
+    liquid_handler: LH-B
