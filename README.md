@@ -335,9 +335,8 @@ generated them from the `uc1-stable-campaign`, `uc2-chronic-precision-drift` and
 information about people. Each folder's `coral_uc_manifest.json` records the
 resolved configuration, random seed and R session used to generate it.
 
-The datasets are also archived on Zenodo:
-[https://doi.org/10.5281/zenodo.XXXXXXX](https://doi.org/10.5281/zenodo.XXXXXXX)
-<!-- TODO: replace the placeholder Zenodo DOI above (both occurrences) with the real link once the deposit is published. -->
+The datasets are also archived on Zenodo: 
+[https://doi.org/10.5281/zenodo.25205952](https://doi.org/10.5281/zenodo.25205952)
 
 ## Maintenance
 
