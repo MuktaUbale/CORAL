@@ -54,6 +54,13 @@ From the repository root, with the required packages installed (`renv::restore()
 and the wallet / environment variables configured:
 
 ```sh
+export CORAL_DATA_SOURCE=file
+export CORAL_DATA_PATH="$PWD/data/UC1/coral_uc_lowercase_adapter.rds"
+```
+
+To run with the simulated datasets rather than an Oracle image, set `CORAL_DATA_SOURCE` to file by exporting the environment variable and then set `CORAL_DATA_PATH` to the desired data RDS file. For example:
+
+```sh
 Rscript scripts/dashboard.R
 ```
 
