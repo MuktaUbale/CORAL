@@ -1,25 +1,30 @@
-# TODO: replace the placeholder authors below with the real author list
-#       (one entry per person, in citation order). Add `orcid:` for each
-#       author as https://orcid.org/XXXX-XXXX-XXXX-XXXX once known.
-# TODO: replace the placeholder Zenodo DOI (zenodo.XXXXXXX) with the real
-#       one once the deposit is published; it also appears in README.md.
-# TODO: add `repository-code:` (URL of the public repository) and
-#       `date-released:` (YYYY-MM-DD) when the release is cut.
-# TODO: once the CORAL paper is published, add a `preferred-citation:`
-#       block pointing to it.
 cff-version: 1.2.0
 message: "If you use CORAL, please cite it using the metadata below."
 type: software
 title: "CORAL: Cell Line Outlier Reporting and Analysis"
 version: 2.0.0
 license: MIT
-doi: 10.5281/zenodo.XXXXXXX
 authors:
-  - family-names: "Lastname1"
-    given-names: "Firstname1"
+  - family-names: "Ubale"
+    given-names: "Mukta"
     affiliation: "Ellison Medical Institute"
-  - family-names: "Lastname2"
-    given-names: "Firstname2"
+  - family-names: "Singhera"
+    given-names: "Fakhar U."
+    affiliation: "Ellison Medical Institute; University of Southern California"
+  - family-names: "Coleman"
+    given-names: "Abby"
+    affiliation: "Ellison Medical Institute"
+  - family-names: "Huang"
+    given-names: "Mickey"
+    affiliation: "Ellison Medical Institute"
+  - family-names: "Coban"
+    given-names: "Sevde"
+    affiliation: "Ellison Medical Institute"
+  - family-names: "Bagsic"
+    given-names: "Roi"
+    affiliation: "Ellison Medical Institute"
+  - family-names: "Chen"
+    given-names: "Xingyao"
     affiliation: "Ellison Medical Institute"
 abstract: >-
   CORAL is an R Shiny dashboard for quality control of plate-based cell line
